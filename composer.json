@@ -1,0 +1,23 @@
+{
+  "name": "lobibus/bus-ticket-booking",
+  "description": "MVC PHP/MySQL skeleton for bus ticket booking website.",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.0",
+    "phpmailer/phpmailer": "^7.1",
+    "league/oauth2-google": "^5.0",
+    "chillerlan/php-qrcode": "^5.0"
+  },
+  "suggest": {
+    "endroid/qr-code": "Generate QR code images for tickets."
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    },
+    "files": [
+      "app/Core/Helper.php"
+    ]
+  }
+}
